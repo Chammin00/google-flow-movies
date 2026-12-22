@@ -1,0 +1,56 @@
+{
+  "title": "HELL'S PARADISE: SHINOBI OF THE BLOOMING CAP",
+  "subtitle_jp": "\u5730\u7344\u697d\uff1a\u30ad\u30ce\u30b3\u5fcd\u6cd5\u5e16",
+  "impact_timestamps_sec": [
+    12.125,
+    16.417,
+    20.125,
+    23.625,
+    27.75,
+    30.75
+  ],
+  "deliverables": {
+    "jp_sub": {
+      "path": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\masters\\HELLS_PARADISE_TOAD_JP_SUB.mp4",
+      "duration_sec": 34.167,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "pix_fmt": "yuv420p",
+      "sample_rate": 48000,
+      "channels": 2,
+      "integrated_lufs": -14.28,
+      "true_peak_dbtp": -0.51,
+      "size_bytes": 102202554
+    },
+    "clean": {
+      "path": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\masters\\HELLS_PARADISE_TOAD_CLEAN.mp4",
+      "duration_sec": 34.167,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "pix_fmt": "yuv420p",
+      "sample_rate": 48000,
+      "channels": 2,
+      "integrated_lufs": -14.28,
+      "true_peak_dbtp": -0.51,
+      "size_bytes": 102493607
+    },
+    "short_9x16": {
+      "path": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\publish\\shorts\\HELLS_PARADISE_TOAD_SHORT_9x16.mp4",
+      "duration_sec": 24.5,
+      "width": 1080,
+      "height": 1920,
+      "fps": "24/1",
+      "pix_fmt": "yuv420p",
+      "sample_rate": 48000,
+      "channels": 2,
+      "integrated_lufs": -14.39,
+      "true_peak_dbtp": -0.15,
+      "size_bytes": 49839969
+    },
+    "storyboard": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\storyboard_sheet.png",
+    "thumbnail": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\publish\\THUMBNAIL.png",
+    "score": "G:\\My Drive\\Antigravity\\Projects\\Google Flow- Movies\\hells-paradise-toad\\audio\\hells_paradise_score.wav"
+  }
+}
